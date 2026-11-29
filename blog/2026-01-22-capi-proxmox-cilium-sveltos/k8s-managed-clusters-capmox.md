@@ -16,6 +16,10 @@ Learn how to use the [image-builder](https://github.com/kubernetes-sigs/image-bu
 <!--truncate-->
 ![title image reading "CAPMOX architecture diagram outlining Cluster API managing Proxmox Kubernetes clusters "](capmox.png)
 
+:::note
+Check out the updated version of the blog post [here](../2026-11-23-capi-proxmox-9221-updates/k8s-managed-clusters-capmox-tshoot-insights.md). It reflects my experience working with Proxmox **9.2.x**.
+:::
+
 ## Scenario
 
 If someone were to tell me that CAPI will solve most of my issues when it comes to the lifecycle of Kubernetes clusters across on-premises and Cloud environments, I would smile and stay silent. My first interaction with CAPI was overwhelming. I found it hard to navigate through the documentation, as many of the providers were in an early or experimental state, and the main question was whether the project would continue to evolve or be forgotten. The choice back then was hard to make.  More stable or safer bets were available, like Infrastructure as Code (IaC) tools using Terraform providers and Ansible for configuration.
