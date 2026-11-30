@@ -54,8 +54,8 @@ const siteStructuredData = {
         "OpenTofu", "Infrastructure as Code", "Docker",
         "Networking", "Data Center"
       ],
-      jobTitle: "DevOps Consulting Engineer",
-      description: "DevOps and GitOps expert specialising in Kubernetes, cloud-native solutions, and infrastructure automation"
+      jobTitle: "Technical Marketing Engineer at Isovalent, Cisco",
+      description: "Technical Marketing Engineer at Isovalent, Cisco, specialising in Kubernetes, cloud-native solutions, and infrastructure automation"
     }
   ]
 };
