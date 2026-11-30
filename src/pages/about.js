@@ -16,13 +16,13 @@ function IntroSection() {
         <img
           className={clsx(styles.profilePicture, 'margin-bottom--md')}
           src={PROFILE_IMAGE}
-          alt="Eleni Grosdouli, DevOps Consulting Engineer at Cisco specialising in Kubernetes and cloud-native technologies."
+          alt="Eleni Grosdouli, Technical Marketing Engineer at Isovalent, Cisco specialising in Kubernetes and cloud-native technologies."
           width="250"
           height="250"
         />
-        <Heading as="h1">About Eleni Grosdouli - DevOps Consulting Engineer</Heading>
+        <Heading as="h1">About Eleni Grosdouli - Technical Marketing Engineer at Isovalent, Cisco</Heading>
         <p className="hero__subtitle">
-          As a DevOps Consulting Engineer at <a href="https://www.cisco.com/">Cisco Solutions GmbH</a>, I'm deeply involved in the cloud-native ecosystem.
+          As a Technical Marketing Engineer at <a href="https://isovalent.com/">Isovalent, Cisco</a>, I'm deeply involved in the cloud-native ecosystem.
           My main technical skills are Kubernetes, Docker, containers, Infrastructure as Code tools, and networking in data centres. I'm driven by solving complex challenges across different environments.
           <br /><br />
           Feel free to reach out to any available platform!
@@ -108,16 +108,16 @@ export default function AboutPage() {
 
   return (
     <Layout
-      title="About Eleni Grosdouli - DevOps & Kubernetes Engineer"
-      description="Eleni Grosdouli is a DevOps Consulting Engineer at Cisco specialising in Kubernetes, GitOps, Cilium, Sveltos, and cloud-native infrastructure for on-prem and cloud data centres.">
+      title="About Eleni Grosdouli - Technical Marketing Engineer at Isovalent, Cisco"
+      description="Eleni Grosdouli is a Technical Marketing Engineer at Isovalent, Cisco specialising in Kubernetes, GitOps, Cilium, Sveltos, and cloud-native infrastructure for on-prem and cloud data centres.">
       <Head>
         <link rel="canonical" href={`${siteConfig.url}/about`} />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content={`${siteConfig.url}/about`} />
         <meta property="profile:first_name" content="Eleni" />
         <meta property="profile:last_name" content="Grosdouli" />
-        <meta name="twitter:title" content="About Eleni Grosdouli - DevOps & Kubernetes Engineer" />
-        <meta name="twitter:description" content="Eleni Grosdouli is a DevOps Consulting Engineer at Cisco specialising in Kubernetes, GitOps, Cilium, Sveltos, and cloud-native infrastructure for on-prem and cloud data centres." />
+        <meta name="twitter:title" content="About Eleni Grosdouli - Technical Marketing Engineer at Isovalent, Cisco" />
+        <meta name="twitter:description" content="Eleni Grosdouli is a Technical Marketing Engineer at Isovalent, Cisco specialising in Kubernetes, GitOps, Cilium, Sveltos, and cloud-native infrastructure for on-prem and cloud data centres." />
       </Head>
       <main>
         <section className={styles.aboutPageContent}>
