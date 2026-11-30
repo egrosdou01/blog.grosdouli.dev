@@ -1,4 +1,4 @@
-[![CI](https://github.com/egrosdou01/personal-blog/actions/workflows/deploy.yml/badge.svg)](https://github.com/egrosdou01/personal-blog/actions)
+[![CI](https://github.com/egrosdou01/personal-blog/actions/workflows/deploy.yml/badge.svg)](https://github.com/egrosdou01/blog.grosdouli.dev/actions)
 [![License](https://img.shields.io/badge/license-Apache-blue.svg)](LICENSE)
 
 # Website
