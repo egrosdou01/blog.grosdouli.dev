@@ -46,6 +46,14 @@ const talks = [
     title: 'Your Network Is Already a Compute Platform. Time To Treat It Like One',
     description: 'Network switches and routers are no longer passive packet forwarders. They have been running containers for some time already. Virtual Kubelet eliminates this. Network devices become Kubernetes nodes. Workloads are provisioned with standard kubectl commands.',
   },
+  {
+    id: '',
+    permalink: 'https://zoom.us/rec/play/Ky4hzsnYk52DRt7r3tpIV7l6lPnlDT5AFAua5ww9ZS5POPtwTB0ShhiKh9gT550U--QwhcfJbVJc6kW6.vJuus5zcXG3AaCyv?accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&oldStyle=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2FRwlY_F2TzOpFUeEbngDyXwGqo0uye_fnGOzoGUz42oTCld4nqsmv9YVOc2rfTcEF.-Y1KgmWxQUsp7q-R',
+    date: '2026-12-04',
+    formattedDate: '4th December 2026',
+    title: 'Artificial Intelligence Technical Community Group - Fleet Management for AI Native Harnesses at Scale',
+    description: 'Learn how Sveltos and the advanced Event Framework helps teams with AI native harnesses at scale. The session was an introduction to Sveltos with a live demo to showcase the value of the project.'
+  },
 ];
 
 const thumbnailResolutions = [
