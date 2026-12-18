@@ -194,3 +194,11 @@ akamai cloud:
   label: Akamai Cloud
   permalink: /akamai
   description: "Akamai Cloud Platform refers to Akamai's suite of cloud computing services, leveraging its global edge network to deliver high-performance, secure, and scalable solutions for applications and content."
+shirudo:
+  label: Shirudo
+  permalink: /shirudo
+  description: "Shirudo is an open-source BPF-based security platform."
+eBPF:
+  label: eBPF
+  permalink: /ebpf
+  description: "eBPF is a revolutionary technology with origins in the Linux kernel that can run sandboxed programs in a privileged context such as the operating system kernel."
