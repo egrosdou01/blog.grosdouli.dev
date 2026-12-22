@@ -16,6 +16,10 @@ Learn how to use [Sveltos](https://github.com/projectsveltos) to automate the cr
 <!--truncate-->
 ![title image reading "CAMPOX with Sveltos"](capmox_sveltos.png)
 
+:::tip
+Check out the updated version of the blog post [here](../2026-11-23-capi-proxmox-9221-updates/k8s-managed-clusters-capmox-tshoot-insights.md). It reflects my experience working with Proxmox **9.2.x**.
+:::
+
 ## Scenario
 
 In [part 1](./k8s-managed-clusters-capmox.md) of the series we explored how to use the [CAPMOX provider](https://github.com/ionos-cloud/cluster-api-provider-proxmox) to spin up and down Kubernetes clusters on [Proxmox](https://proxmox.com/en/). [Cilium](https://cilium.io/) was the prefered Container Network Interface (CNI) for the setup.
