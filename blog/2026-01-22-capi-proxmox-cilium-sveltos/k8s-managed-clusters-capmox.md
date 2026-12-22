@@ -16,7 +16,7 @@ Learn how to use the [image-builder](https://github.com/kubernetes-sigs/image-bu
 <!--truncate-->
 ![title image reading "CAPMOX architecture diagram outlining Cluster API managing Proxmox Kubernetes clusters "](capmox.png)
 
-:::note
+:::tip
 Check out the updated version of the blog post [here](../2026-11-23-capi-proxmox-9221-updates/k8s-managed-clusters-capmox-tshoot-insights.md). It reflects my experience working with Proxmox **9.2.x**.
 :::
 

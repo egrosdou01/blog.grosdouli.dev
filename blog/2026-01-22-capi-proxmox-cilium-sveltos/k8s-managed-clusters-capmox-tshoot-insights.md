@@ -16,6 +16,10 @@ We continue where we left off with the [CAPMOX deployment](./k8s-managed-cluster
 <!--truncate-->
 ![title image reading "Troubleshooting Focus"](focus.png)
 
+:::tip
+Check out the updated version of the blog post [here](../2026-11-23-capi-proxmox-9221-updates/k8s-managed-clusters-capmox-tshoot-insights.md). It reflects my experience working with Proxmox **9.2.x**.
+:::
+
 ## Scenario
 
 The post is an attempt to help users troubleshoot common CAPMOX issues in their environment. Every environment is unique, and different issues could arise. Follow along, and let’s fix them!
