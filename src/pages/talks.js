@@ -54,6 +54,14 @@ const talks = [
     title: 'Artificial Intelligence Technical Community Group - Fleet Management for AI Native Harnesses at Scale',
     description: 'Learn how Sveltos and the advanced Event Framework helps teams with AI native harnesses at scale. The session was an introduction to Sveltos with a live demo to showcase the value of the project.'
   },
+  {
+    id: '4K0Hdw46buA',
+    permalink: 'https://www.youtube.com/watch?v=4K0Hdw46buA',
+    date: '2026-12-10',
+    formattedDate: '10th December 2026',
+    title: 'No More Glue Code: Rethinking Platform Operations With an Event Driven Approach',
+    description: '50% of Kubernetes clusters resist standardisation. 9% of organisations manage 3+ CI/CD tools. Platform engineers drown in glue code instead of building reliable platforms'
+  },
 ];
 
 const thumbnailResolutions = [
